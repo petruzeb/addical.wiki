@@ -12,3 +12,4 @@ Ben
 * check timespan (planning)
 * delivery dates
 * clarify user stories and use cases 
+* clarify items to clarify: [link](https://github.com/petruzeb/addical/wiki/Items-to-clarify)
