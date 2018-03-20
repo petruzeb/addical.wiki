@@ -1,0 +1,14 @@
+Barta
+
+* repository (done)
+* create basic docs (done)
+* create API specification (in progress)
+* create simple frontend (for testing)
+* create API containerized version (public cloud deployable)
+* testing
+
+Ben
+
+* check timespan (planning)
+* delivery dates
+* clarify user stories and use cases 
