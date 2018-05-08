@@ -27,3 +27,21 @@ Klient:
 - zobrazit svá data
 - upravit nastavení konta (heslo, souhlas, atd.)
 
+Nasazení a správa služby
+
+Projekt počítá s nasazením do prostědí veřejné infrastruktury (cloudu AWS). Hlavním důvody pro tuto formu nasezení jsou:
+
+- jednoduché nasazení i správa celého řešení
+- dlouhodobá udržitelnlost a nezávislost na externích subjektech
+- transparentní vyúčtování nákladů (Amazon Cloud Services poskytuje detailní fakturu za využívání inrastruktury)
+- bezpečnost (AWS je GDPR compatibilní a bez-serverová řešení neposkytují obvyklé vektory útoku)
+- dostupnost (odpadají problémy s údržbou, kapacitou a infrastrukturou obecně)
+
+Fáze nasazení projektu
+
+- implementace základních funkcí a jejich nasazení pro účely demonstrace v nejjednodušší formě (bez designu) - konec června 2018 (Bartoloměj Petruželka)
+- demonstrace (adiktologové a Bartoloměj Petruželka)
+- implementace doplňujícich požadavků dle zpětné vazby adiktologů (červenec 2018) (Bartoloměj Petruželka)
+- nasazení plné verze grafického rozhraní (srpen 2018) (Bartoloměj Petruželka)
+- vytvoření cloud entity pro VFN (září 2018)
+- nasazení do produkčního prostředí (září 2018)
